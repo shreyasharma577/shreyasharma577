@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shreya Sharma</h1>
+<h1 align="center">Hi, I'm Shreya Sharma</h1>
 
 <h3 align="center">Second-Year B.Tech Student at Jaypee Institute of Information Technology (JIIT)</h3>
 
@@ -11,11 +11,10 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 ## 👩‍💻 About Me
 
 - 🎓 Second-Year B.Tech Student at Jaypee Institute of Information Technology (JIIT)
-- 💻 Aspiring Full-Stack Web Developer
-- 🌱 Currently learning React, Node.js, Express.js and Data Structures & Algorithms
-- 🚀 Passionate about solving problems and building real-world web applications
-- 📚 Constantly exploring modern web technologies and improving my development skills
-- 🎯 Goal: Build impactful software and contribute to open-source projects
+- Full-Stack Web Developer
+- Currently learning React, Node.js, Express.js and Data Structures & Algorithms
+- Passionate about solving problems and building real-world web applications
+- Constantly exploring modern web technologies and improving my development skills
 
 ---
 
@@ -27,24 +26,14 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 ---
 
-## 🌱 Currently Learning
-
-- ⚛️ React.js
-- 🟢 Node.js
-- 🚀 Express.js
-- 📘 Data Structures & Algorithms
-- 🔥 Full-Stack Web Development
+## TechStacka
+- React.js
+- Node.js
+- Express.js
+- Data Structures & Algorithms
+- Full-Stack Web Development
 
 ---
-
-## 🚀 Featured Projects
-
-- **Kanban Board**
-- **Mystery Quest Game**
-- **Quiz App**
-- **To-do App**
-
-More exciting projects coming soon!
 
 
 <p align="center">
