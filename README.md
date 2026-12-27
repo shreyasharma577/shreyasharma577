@@ -8,9 +8,9 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Second-Year B.Tech Student at Jaypee Institute of Information Technology (JIIT)
+- Second-Year B.Tech Student at Jaypee Institute of Information Technology (JIIT)
 - Full-Stack Web Developer
 - Currently learning React, Node.js, Express.js and Data Structures & Algorithms
 - Passionate about solving problems and building real-world web applications
@@ -18,7 +18,7 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,git,github,vscode" />
@@ -37,5 +37,5 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 
 <p align="center">
-✨ Always learning, always building. ✨
+Always learning, always building. ✨
 </p>
