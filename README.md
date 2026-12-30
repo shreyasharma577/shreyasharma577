@@ -26,7 +26,7 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 ---
 
-## TechStacka
+## TechStack
 - React.js
 - Node.js
 - Express.js
