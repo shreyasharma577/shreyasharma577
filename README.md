@@ -3,7 +3,7 @@
 <h3 align="center">Second-Year B.Tech Student at Jaypee Institute of Information Technology (JIIT)</h3>
 
 <p align="center">
-Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Building Scalable Web Applications
+Full-Stack Web Developer • DSA Enthusiast • Passionate About Building Scalable Web Applications
 </p>
 
 ---
@@ -26,13 +26,33 @@ Aspiring Full-Stack Web Developer • DSA Enthusiast • Passionate About Buildi
 
 ---
 
-## TechStack
-- React.js
-- Node.js
-- Express.js
+## Tech Stack
+
+**Languages**
+- C++ (Data Structures & Algorithms)
+- C (Systems / Unix Programming)
+- JavaScript & TypeScript
+
+**Frontend**
+- React.js & Vite
+- Three.js / React Three Fiber
+- Framer Motion
+- HTML & CSS
+
+**Backend & Databases**
+- Node.js & Express.js
+- MySQL
+- REST APIs & Session-based Authentication (Helmet, bcrypt)
+
+**Tools & Deployment**
+- Git & GitHub
+- VS Code & PowerShell
+- Vercel & Render
+
+**Core CS**
 - Data Structures & Algorithms
 - Full-Stack Web Development
-
+- Machine Learning Fundamentals (Python)
 ---
 
 
